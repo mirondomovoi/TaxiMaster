@@ -11,7 +11,7 @@ namespace TaxiMaster.Models
         public int Driver_ID { get; set; }
         public string FIO { get; set; }
         public DateTime DOB { get; set; }
-        public int LicenseNum { get; set; }
+        public string LicenseNum { get; set; }
         public DateTime LicenseED { get; set; }
         public string Adress {  get; set; }
         public string PhoneNum { get; set; }

@@ -31,5 +31,16 @@ namespace TaxiMaster.UI_Controls
         {
 
         }
+
+        public void In_Dat_UI(Models.Driver driver)
+        {
+            label_FIO.Text = driver.FIO;
+            label_DOB.Text = driver.DOB.Date.ToString("dd.MM.yyyy");
+            label_VUaD.Text = $"{driver.LicenseNum} / {driver.LicenseED.Date.ToString("dd.MM.yyyy")}";
+            label_Adress.Text = driver.Adress;
+            label_Tel.Text = driver.PhoneNum;
+            label_email.Text = driver.Email;
+            label_percent.Text = $"{driver.Percent.ToString()}%";
+        }
     }
 }

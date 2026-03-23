@@ -10,7 +10,7 @@ namespace TaxiMaster.Database
     public static class DatabaseConnection
     {
 
-        static string connection_string = "Data Source=DESKTOP-B4BOVIR\\SQLEXPRESS;Initial Catalog=TaxiMaster_New;Integrated Security=True;Trust Server Certificate=True";
+        static string connection_string = "Data Source=DESKTOP-B4BOVIR\\SQLEXPRESS;Initial Catalog=TaxiMaster_New;Integrated Security=True";
 
         static SqlConnection connect = new SqlConnection(connection_string);
 

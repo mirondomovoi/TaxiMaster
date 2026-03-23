@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using TaxiMaster.Service;
 using TaxiMaster.UI_Controls;
 
 namespace TaxiMaster
@@ -25,11 +26,18 @@ namespace TaxiMaster
 
         private void InitData()
         {
-            for (int i = 0; i <3; i++) {
+            Driver_Service driver = new Driver_Service();
+
+            var list = driver.GetAll();
+
+            foreach (var item in list) 
+            {
                 Driver_UI UI1 = new Driver_UI();
                 UI1.Dock = DockStyle.Top;
+                UI1.In_Dat_UI(item);
                 panel3.Controls.Add(UI1);
             }
+
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -65,6 +73,16 @@ namespace TaxiMaster
         private void button_Trips_Click(object sender, EventArgs e)
         {
             splitContainer2.Visible = true;
+        }
+
+        private void panel3_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            
         }
     }
 }
